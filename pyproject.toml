@@ -1,0 +1,13 @@
+[project]
+name = "strands-agents-first-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.62.0",
+    "openai>=1.99.6",
+    "pyttsx3>=2.99",
+    "strands-agents>=1.4.0",
+    "strands-agents-tools>=0.2.3",
+]
